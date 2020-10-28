@@ -78,3 +78,11 @@
   - Code freeze
 + 01/07/2021
   - Complete Wiki
+***
+### ETC
++ Reference
+  - https://youtu.be/MtiUx_szKbI
+  - https://youtu.be/khavGQ7Dy3c
++ Communication Channel
+  - Discord: communicate + sharing screen
+  - Github: upload documents
