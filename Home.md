@@ -56,16 +56,16 @@
 ### PLAN
 + 11/04/2020
   - Familiarizing with unity3d, github
-    [ ]  Setting development environment (Unity, github)
-    [ ]  Following unity basic tutorial
+    - [ ] Setting development environment (Unity, github)
+    - [ ] Following unity basic tutorial
   - Specifying project scope
-    [ ]  User Stories(Use case) (~11/1)
+    - [ ] User Stories(Use case) (~11/1)
       + e.g. student wants to know how molecule(ethanol) looks like
-    [ ]  Create fitting Personas (~11/1)
+    - [ ] Create fitting Personas (~11/1)
       + Student
       + Teacher
-    [ ]  Storyboards for your selected idea
-    [ ]  (Option) Defining basic UI using Adobe XD
+    - [ ] Storyboards for your selected idea
+    - [ ] (Option) Defining basic UI using Adobe XD
 + 11/11/2020
   - [TBD]
 + 11/18/2020
