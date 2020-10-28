@@ -1,6 +1,3 @@
-[![3dethanol]](https://discordapp.com/channels/@me/769488122261667851/771051167404392488)
-
-
 ### TEAM MEMBER
 > Marie-Christin Reiner
 >
