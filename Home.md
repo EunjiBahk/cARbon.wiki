@@ -53,32 +53,6 @@
     * The app is designed for high school or college students taking chemistry courses.
 
 ***
-### PLAN
-+ 11/04/2020
-  - Familiarizing with unity3d, github
-    - [ ] Setting development environment (Unity, github)
-    - [ ] Following unity basic tutorial
-  - Specifying project scope
-    - [ ] User Stories(Use case) (~11/1)
-      + e.g. student wants to know how molecule(ethanol) looks like
-    - [ ] Create fitting Personas (~11/1)
-      + Student
-      + Teacher
-    - [ ] Storyboards for your selected idea
-    - [ ] (Option) Defining basic UI using Adobe XD
-+ 11/11/2020
-  - [TBD]
-+ 11/18/2020
-  - [TBD]
-+ 11/25/2020
-  - Proof of Concept(Short demonstration)
-+ 12/09/2020
-  - Usability Test
-+ 12/23/2020
-  - Code freeze
-+ 01/07/2021
-  - Complete Wiki
-***
 ### ETC
 + Reference
   - https://youtu.be/MtiUx_szKbI
