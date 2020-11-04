@@ -16,6 +16,6 @@
   - …the students understand chemistry and remember something for later.
   - …the students can understand the world and its phenomena a little better.
 
-![Persona-Teacher](https://ifh.cc/g/7RvQuE.jpg)
-![Persona-Student](https://ifh.cc/g/IQpgZN.jpg)
-![Storyboard](https://ifh.cc/g/4A5qB8.jpg)
+<img src="https://ifh.cc/g/7RvQuE.jpg" alt="Persona-Teacher" width=80%>
+<img src="https://ifh.cc/g/IQpgZN.jpg" alt="Persona-Student" width=80%>
+![Storyboard](https://ifh.cc/g/gjrvha.jpg)
