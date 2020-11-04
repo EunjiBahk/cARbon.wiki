@@ -1,3 +1,3 @@
-![Persona-Teacher](https://ifh.cc/v-7RvQuE)
-![Persona-Student](https://ifh.cc/v-IQpgZN)
+![Persona-Teacher](https://ifh.cc/g/7RvQuE.jpg)
+![Persona-Student](https://ifh.cc/g/IQpgZN.jpg)
 ![Storyboard](https://ifh.cc/g/4A5qB8.jpg)
