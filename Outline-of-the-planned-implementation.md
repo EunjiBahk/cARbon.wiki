@@ -115,12 +115,16 @@
       * Which device do you want to use for this app? e.g. tablet.. 
       * Why will you continue to use this app? What will stop you from using this app in the future?
   + Prepare Usability Test
-    - 
-    - 
-    - 
+    - PC, Phone (multiple participants can be tested at the same time)
+    - prepare questionnaire and print it
+    - prepare image target - 2set
   + How to Usability Test
-    - 
-    - 
+    - Ask “Before Use”
+    - Introduction about the APP
+    - Let them use App with instruction from us, and ask “During Use”
+      * Teach them about the structure, name of molecules at the learn scene
+      * How to use markers to see what a whole structure of molecules looks like from all viewpoints by moving a marker
+    - Ask “After Use”
 
 ## 26/11-22/12
   + Reinforce database (up to 10 models)
