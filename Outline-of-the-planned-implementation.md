@@ -126,12 +126,16 @@
       * How to use markers to see what a whole structure of molecules looks like from all viewpoints by moving a marker
     - Ask “After Use”
 
-## 26/11-22/12
+## 10/12-22/12
+  + Improve Image target
+    - Add name
+    - Add icon or symbol to get higher rate on vuforia database
   + Reinforce database (up to 10 models)
   + Learn scene
     - make it more elaborate based on feedback
   + Game scene
     - make it more elaborate based on feedback
+    - put more information on the result
 
 ## 23/12
   + Code freeze
