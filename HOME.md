@@ -1,4 +1,4 @@
-# [AVR Project] 
+# AVR Project
 
 ### c-AR-bon
 
