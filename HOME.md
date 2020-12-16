@@ -1,6 +1,6 @@
 # [AVR Project] 
 
-### 3D Organic Chemistry Molecule
+### c-AR-bon
 
 > This project will build useful 3D chemistry molecules in Augmented Reality(AR) for educational purposes. 
 >
