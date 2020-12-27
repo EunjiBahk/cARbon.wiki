@@ -7,5 +7,5 @@
 ### Image Targets
 * An easy solution to improve the differentiation of the target images is to add a simple symbol/logo/icon on the target image that changes its position.
 
-### Testing
+### User Tests
 * Even with only a few test persons it was possible to spot errors and weak points. With the results, we could improve especially our quiz scene and the target images.
