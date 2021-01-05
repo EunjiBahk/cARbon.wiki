@@ -17,7 +17,8 @@
 
 ## DEMO VIDEO
 ### 1. Learn chemistry molecules through interactive 3d models and informative markers
-[![Video for learn scene 1](https://img.youtube.com/vi/tnXR9OP3_qI/0.jpg)](https://www.youtube.com/watch?v=tnXR9OP3_qI)  [![Video for learn scene 2](https://img.youtube.com/vi/2yfCi-KD3t4/0.jpg)](https://www.youtube.com/watch?v=2yfCi-KD3t4)
+[![Video for learn scene 1](https://img.youtube.com/vi/tnXR9OP3_qI/0.jpg)](https://www.youtube.com/watch?v=tnXR9OP3_qI) 
+[![Video for learn scene 2](https://img.youtube.com/vi/2yfCi-KD3t4/0.jpg)](https://www.youtube.com/watch?v=2yfCi-KD3t4)
 
 ### 2. Quiz
 [![Video for quiz scene](https://img.youtube.com/vi/FYoAeCBYw3g/0.jpg)](https://www.youtube.com/watch?v=FYoAeCBYw3g)
